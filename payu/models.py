@@ -39,9 +39,9 @@ from payu.conf import (
 
 
 class PayUIPN(models.Model):
-    REFNO = models.CharField(max_length=9, verbose_name="ePayment reference")
+    REFNO = models.CharField(max_length=16, verbose_name="ePayment reference")
     REFNOEXT = models.CharField(max_length=100, verbose_name="Merchant reference")
-    ORDERNO = models.CharField(max_length=6, verbose_name="Merchant order #")
+    ORDERNO = models.CharField(max_length=16, verbose_name="Merchant order #")
     ORDERSTATUS = models.CharField(
         max_length=18, choices=PAYU_PAYMENT_STATUS, verbose_name="Status"
     )
